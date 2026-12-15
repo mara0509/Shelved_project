@@ -271,28 +271,6 @@ Firestore collections:
 **Relationships:** a `User` owns many `Books` and many `ReadingLists` (via `OwnerId`); a `ReadingList` contains many `Books` (via `BookIds`); a `Book` can be a copy of a `CatalogBook` (via `CatalogBookId`).
 
 
-
-## Project structure
-
-Shelved_project/
-├── Solution/
-│   ├── Shelved.sln
-│   ├── backend/                     ASP.NET Core Web API
-│   │   ├── Authentication/          GoogleTokenHandler
-│   │   ├── Controllers/             Auth, Books, BookCatalog, ReadingLists, AdminUsers, AuthTest
-│   │   ├── Dtos/                    Request shapes
-│   │   ├── Models/                  User, Book, CatalogBook, ReadingList
-│   │   ├── Repositories/            Interfaces + Firestore implementations
-│   │   ├── Services/                GoogleBooksService
-│   │   ├── Properties/launchSettings.json
-│   │   └── Program.cs               DI, auth, Swagger, pipeline
-│   └── frontend/                    React + TypeScript + Vite SPA
-│       ├── src/App.tsx              All pages and client logic
-│       ├── src/App.css, index.css   Styles
-│       └── vite.config.ts           Dev proxy to the API
-└── Code/                            ShelvedAgent: separate experimental .NET console project (AI agent packages)
-
-
 ## Running the project locally
 
 ### Prerequisites
