@@ -271,35 +271,3 @@ Firestore collections:
 **Relationships:** a `User` owns many `Books` and many `ReadingLists` (via `OwnerId`); a `ReadingList` contains many `Books` (via `BookIds`); a `Book` can be a copy of a `CatalogBook` (via `CatalogBookId`).
 
 
-## Running the project locally
-
-### Prerequisites
-- .NET 10 SDK
-- Node.js and npm
-- A Firebase/Firestore project and Google Cloud credentials available to the backend (for example via `GOOGLE_APPLICATION_CREDENTIALS`)
-- A Google Books API key
-
-### Backend
-
-
-cd Solution/backend
-
-# required
-export Jwt__Key="<a long random secret, at least 32 characters>"
-export GOOGLE_BOOKS_API_KEY="<your Google Books API key>"
-
-# optional: this email is always given the Admin role
-export Admin__Email="<admin email>"
-
-dotnet run --launch-profile http     # API on http://localhost:5085
-
-
-Swagger UI is available at `http://localhost:5085/swagger` in Development.
-
-### Frontend
-
-cd Solution/frontend
-npm install
-npm run dev                          
-
-
