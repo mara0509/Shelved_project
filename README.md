@@ -2,8 +2,6 @@
 
 Shelved is a web application for keeping track of your reading life. Readers build a personal library, track their reading status and progress, rate books, organise them into reading lists and follow a yearly reading goal. Administrators curate a shared book catalog (fed by the Google Books API) and manage user accounts.
 
-> *"A quieter way to keep track of every book."*
-
 ## Table of contents
 
 - [Architecture](#architecture)
